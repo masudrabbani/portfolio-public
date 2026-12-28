@@ -2,7 +2,7 @@
   "format": "portfolio-public-pages-v1",
   "basePath": "/",
   "origin": "https://masudrabbani.com",
-  "archiveSha256": "0c7fac2c34a0aa147cc798234121766c371e495d2b3a8689ce6842a29cd80896",
+  "archiveSha256": "ea5a4a71d89ae4cdf6a8ec7f325e670c936454a481c06d8da99602334200db2f",
   "files": [
     {
       "path": ".nojekyll",
@@ -12,7 +12,7 @@
     {
       "path": "404.html",
       "bytes": 11355,
-      "sha256": "99884e4d1136fe5a9c03d61ab6cad9822f248d2a093c776a0c456a3eaa05469d"
+      "sha256": "7a40d34022ca865caff919587c005ecd666affb3dbebf602d83544224138f447"
     },
     {
       "path": "404.rsc",
@@ -22,22 +22,22 @@
     {
       "path": "about.rsc",
       "bytes": 21655,
-      "sha256": "18bae6a7a4c1bacff172bb6f90ca0e3d0315d8b1b27f235c8f644693a9e34c71"
+      "sha256": "74b3ceeab617447539b9a2e57433bb676d801fb08c0f9f7f413b87f79bb2aef5"
     },
     {
       "path": "about/index.html",
       "bytes": 42137,
-      "sha256": "3ba0e60771d3c2328fcfe02d0cab39d5c7b55fe553cb0f20b4a45dcc21ff8123"
+      "sha256": "1ef4a45e3e535572d90d245cfbf89f9657c86e1270c4c4e0f2976f3fe28a8d68"
     },
     {
       "path": "academic-genealogy.rsc",
       "bytes": 33811,
-      "sha256": "1a7234d095b6a87152d2c5cb6f3aaf06f81b7d177f7c91f3a472198f98f9a3aa"
+      "sha256": "4241af8ee2ea00aa5deb4eb752f0d5dd9f85565fde336cc3a656cbc8e90db50c"
     },
     {
       "path": "academic-genealogy/index.html",
       "bytes": 69100,
-      "sha256": "c42ab1932a597e87f13c255d91f3b9ee489f24d3f4b1e3351f3769e1416ad446"
+      "sha256": "b9ee65e9f201bcf0e07d93c3432756ecab541ecb61c469f5d5df6d0cbf955765"
     },
     {
       "path": "admin/index.html",
@@ -437,67 +437,67 @@
     {
       "path": "blog.rsc",
       "bytes": 25601,
-      "sha256": "3e101e64e7f82ff84326f87505c15302496d4c6c3a4d4eb6a01f66a925942bfc"
+      "sha256": "21f3648857f1f1c73d4a8072d8c83f922274d69ab1b9731183a860888df8591b"
     },
     {
       "path": "blog/can-an-eeg-headset-read-your-mind.rsc",
       "bytes": 34406,
-      "sha256": "6799bf60da596bd6bf1487ecda4ec2c3ba58ae50b3a4e8b73074de40b90f0f42"
+      "sha256": "27951e08e52ebcae9c0c35a030eae1a5ecd5bf456bbc8a5a1aa1fe5c4ef71cc4"
     },
     {
       "path": "blog/can-an-eeg-headset-read-your-mind/index.html",
       "bytes": 68790,
-      "sha256": "a31e36737b63f4e9c2bcdda42f55b8404e0a50cf9f9801df63d8159823fbd1a3"
+      "sha256": "f21954ec74034ee92495823edbef660fd7d988b077dfefa2d15402196b6f85ab"
     },
     {
       "path": "blog/can-an-eeg-headset-really-measure-your-focus.rsc",
       "bytes": 38682,
-      "sha256": "53478eaf6e349e2acc8356dfbeb318e608502758eb0cbf0973d20491416c4de5"
+      "sha256": "71e69c8bf48b4de754f02bcd7c1b6bbdb7bb1268059c11a53a8c6c641b37d84e"
     },
     {
       "path": "blog/can-an-eeg-headset-really-measure-your-focus/index.html",
       "bytes": 77385,
-      "sha256": "b9d9476cf2ba447ee6a759021ef5b096e165cf77026b7283d785aa24de2c3b59"
+      "sha256": "ef954606f9adfbd37b98ae690fcb05c07877ec22ce5f4c2b0c5ce2b4b093cb02"
     },
     {
       "path": "blog/can-hospitals-train-ai-without-sharing-your-health-records.rsc",
       "bytes": 42933,
-      "sha256": "3e5a4544473f987041aff4059818439f2866b1d3e8686109ebbea0461c4adae3"
+      "sha256": "20ed238ae11b9d9651ca698190f4ef0372a34f30ecb3fc63bc6f555c08cd49d3"
     },
     {
       "path": "blog/can-hospitals-train-ai-without-sharing-your-health-records/index.html",
       "bytes": 87756,
-      "sha256": "657128c62903100a34ebd62f4e97a27c93434482498e894c3e079e5af91fcb9a"
+      "sha256": "b8df76ca9100bc6f34b3e85e9601944c6cece2687fcdd26160380ddaa92c675b"
     },
     {
       "path": "blog/could-a-selfie-video-help-measure-blood-oxygen.rsc",
       "bytes": 39582,
-      "sha256": "c76bff4301444e45de64448c152fd502ea70e1d57e00db590e5ff27cbbc55a13"
+      "sha256": "d2f758d47e3141dd497dcf3339218deaebdf0d9190fc79aa3748276f0422cb30"
     },
     {
       "path": "blog/could-a-selfie-video-help-measure-blood-oxygen/index.html",
       "bytes": 79953,
-      "sha256": "8f81a126d8d2e68cd86883bd5a0cbfa9e81cf586716638c1a526078d7477851b"
+      "sha256": "409ec6d2b46869349b7aa25f0f0227e2da90887e4275e96e06c4cc60b517fea4"
     },
     {
       "path": "blog/could-your-phone-count-white-blood-cells.rsc",
       "bytes": 34834,
-      "sha256": "6172fe5c63ad9320dcbcac75344b9d6f543d33a3eaa63fc606815a2c8d7970f6"
+      "sha256": "df543a4402b5ca73bc20dc1f45e86b5eba42bf8b32f045b8d6afa0002367587e"
     },
     {
       "path": "blog/could-your-phone-count-white-blood-cells/index.html",
       "bytes": 70634,
-      "sha256": "9f08471fb7b6a8fdc1fda3e6ddc8e46be91940a9a27c33c9de3b10997d3174c2"
+      "sha256": "74ed0d5ae2dbbfeca28fb068cd269bd061559e47c6cc14a96ae40641e31d2661"
     },
     {
       "path": "blog/does-quantum-ai-always-beat-regular-ai.rsc",
       "bytes": 34501,
-      "sha256": "974f9d9a7749e5fa4b9af03a1c0afb6e961015054889679e9397bc94c4bd49c2"
+      "sha256": "bf40b912d1823e8dbf712d6ef5ffa976ac440eb57a31365f7909b3398d428e6c"
     },
     {
       "path": "blog/does-quantum-ai-always-beat-regular-ai/index.html",
       "bytes": 69572,
-      "sha256": "e6de992835e342508658621ad01a31b06a0b0f65bc55a6046d7592421126b0ee"
+      "sha256": "2ec89e9e9088a8818a55c6ab870721a3477796b1c40cd9a73f1b4fa1b2302f2f"
     },
     {
       "path": "blog/feed-style.xsl",
@@ -512,17 +512,17 @@
     {
       "path": "blog/index.html",
       "bytes": 50685,
-      "sha256": "86a9d07502d3b626d65b13abcda31630397162005e94bd95c9821889f1307da5"
+      "sha256": "283c589aa235f9f871981550d232b336d5eec8deae89d03dd6e339414c4e172b"
     },
     {
       "path": "blog/why-voice-ai-understands-some-accents-better.rsc",
       "bytes": 35463,
-      "sha256": "b62c479d6adb0bf958fe5127f4921bbed50cebaa379af6864c7ecb1efaf5de0b"
+      "sha256": "b2307daba8865be2e264d4c653353871b874a5f4ae8561d308cf8e7fd1971d32"
     },
     {
       "path": "blog/why-voice-ai-understands-some-accents-better/index.html",
       "bytes": 72775,
-      "sha256": "0eb095e9c1b049be712369fccba5f62e686736d62f577a632b69ccfc335fdf12"
+      "sha256": "617503c5d0b0e4b7c6b5922b85bd084d0afc0a6fb3f3fe281365b2291ae844fb"
     },
     {
       "path": "cached-media/20260901-2/apple-touch-icon.png",
@@ -575,12 +575,12 @@
       "sha256": "0c1953d15afb67e20da8333d8b1c03e048c661d01842dad1d351bfa2193077bc"
     },
     {
-      "path": "cached-static/_next/static/afa21e57-db93-47db-b923-6f1e1f72af88/_buildManifest.js",
+      "path": "cached-static/_next/static/395d48b3-5988-48fd-8809-acb4118765dd/_buildManifest.js",
       "bytes": 159,
       "sha256": "47f02b34be6dc481257b6efce4c19e19111f37ef5c437f8ffed44f0da97fa9bb"
     },
     {
-      "path": "cached-static/_next/static/afa21e57-db93-47db-b923-6f1e1f72af88/_ssgManifest.js",
+      "path": "cached-static/_next/static/395d48b3-5988-48fd-8809-acb4118765dd/_ssgManifest.js",
       "bytes": 76,
       "sha256": "653f3e53e89b4f8548ff86c19e92bb3c6b84b6be7485a320b1e00893ed877479"
     },
@@ -600,9 +600,9 @@
       "sha256": "690afc6cbe3cf0178e0b823a4d5aac38c6a6385e59da9afec0a7da5a4e4d95cb"
     },
     {
-      "path": "cached-static/_next/static/chunks/index-CfauD-co.js",
+      "path": "cached-static/_next/static/chunks/index-Drs3PJSe.js",
       "bytes": 186237,
-      "sha256": "e5b296e2c3c01eed4f590f854a91efb0e827647eeb9e9bb6a343b3b26f52a1f0"
+      "sha256": "f840ef665c216afa3d9d1db3e02dac17a0bbf924d5296d0bd48a1d19d7d336a2"
     },
     {
       "path": "cached-static/_next/static/chunks/interactive-arrow-field-BfTMPUSC.js",
@@ -615,9 +615,9 @@
       "sha256": "a422f13c0a5e4eef7c7fafb8a4eeb18a6c7c99b5ba9408d13aa58ebe22cfc83a"
     },
     {
-      "path": "cached-static/_next/static/chunks/layout-segment-context-DS-mXQ5C.js",
+      "path": "cached-static/_next/static/chunks/layout-segment-context-BbJsEbE1.js",
       "bytes": 534,
-      "sha256": "90c50dc7394c8e61fdc34beaa933f4a44c6c15c7ca886f17b9f2131d1c58002b"
+      "sha256": "b794ba5434dd2987ec99bd8407cbde26e8a20ce32ffff5575e4371d1872b7042"
     },
     {
       "path": "cached-static/_next/static/chunks/navigation-errors-CSse9Se6.js",
@@ -650,9 +650,9 @@
       "sha256": "860c63dec989c70d8e372d9d817899b2f88e625859c6e0db7ef79f253acb72f3"
     },
     {
-      "path": "cached-static/_next/static/chunks/visitor-analytics-LslsrTE6.js",
+      "path": "cached-static/_next/static/chunks/visitor-analytics-DOPIZsEJ.js",
       "bytes": 1141,
-      "sha256": "f925e6b41c82997f6aa95fcfc6c29687786ed65bd6622e13a56a55df8f48af39"
+      "sha256": "afbf12219a2eb06f46c795ba368e20e0195a3f67d070cd59b78d6bde2c1edda7"
     },
     {
       "path": "cached-static/_next/static/css/index.BzQtIw4U.css",
@@ -1337,42 +1337,42 @@
     {
       "path": "contact.rsc",
       "bytes": 17809,
-      "sha256": "fa6ba56854f0c5b62ab2fe153ebe429e6852d87a3657a1c60ce7692e14a80cc8"
+      "sha256": "f5a87aad5917e1c12a0654c989ef24765db2ef6670daa8fc4c9c129ecec93444"
     },
     {
       "path": "contact/index.html",
       "bytes": 35639,
-      "sha256": "475bf68ddccf2cfd46fdb55676259c669b6d5e082ecef92011332f97ffdc3c21"
+      "sha256": "321a26c803be4659e61e03159ed58e3fbe6c222dd41915ea3dd1874f632f18ef"
     },
     {
       "path": "cv.rsc",
       "bytes": 24009,
-      "sha256": "d7f5d39d81415f14b19b4fd5687989106781afc67db00010feb09ca8c2e09b19"
+      "sha256": "ab64c76971dc10cf1ac52efec23e6baebbc3c6679070b630017ccbfa5a6929e3"
     },
     {
       "path": "cv/index.html",
       "bytes": 47787,
-      "sha256": "90de9f7b907f2508f5a58c0c28443b91468a224adfedf33f6d6739223ea2fd09"
+      "sha256": "b07bdeb6987c05335927a00dbc555270026da7062d2aeae0af4835e89b6a3621"
     },
     {
       "path": "downloads/Masud-Rabbani-Academic-CV.docx",
-      "bytes": 37781,
-      "sha256": "8424e88f9346f97065b8e960d151bec9bcda3e14891e4c9e004ed9c60b3b8a82"
+      "bytes": 37807,
+      "sha256": "f52818a8f0e67978b734b49266e9ae29a84a3be4ed3b30e188b99e2174afb7e7"
     },
     {
       "path": "downloads/Masud-Rabbani-Academic-CV.pdf",
-      "bytes": 41075,
-      "sha256": "50d1d25ccea934b93e064e1103184a7f275c5bdaf15c0d16fd24dd038c5825a0"
+      "bytes": 41076,
+      "sha256": "ca79c97eed23c3b45299eb7e75bcd427063cc0794dfa2c71d5514cf09bee359a"
     },
     {
       "path": "experience.rsc",
       "bytes": 35561,
-      "sha256": "e3377acd1335ebec35c8fc6e8507285fa59cf7ee5067bc29ddf9138580719b1e"
+      "sha256": "9b0c18fbc1b34d957f5d2cdebf9a9d8bdbd2a2236f178e38fbf239831891ff9f"
     },
     {
       "path": "experience/index.html",
       "bytes": 64843,
-      "sha256": "dec6cf4edb473ea9817556c0fd26b27c771b452f8b2ff5843681d62b95c0d13e"
+      "sha256": "8fe1234ff89ff8d5947020d0257136683ee9f2c957a3133f130b18d654cb1dda"
     },
     {
       "path": "favicon.ico",
@@ -1387,12 +1387,12 @@
     {
       "path": "index.html",
       "bytes": 71005,
-      "sha256": "b41184a667b10e85f6663c870db2cb6f10f91b67bb824a6a78657210e05086bc"
+      "sha256": "d920c1967fe1973fa379ba11ddbee956bfa1c396e5d65d80ec8c5c3cded74c24"
     },
     {
       "path": "index.rsc",
       "bytes": 35318,
-      "sha256": "e562fb1c02bb930de697a8a6e75d51802ceeb8f734e408aeb9f67975e445b664"
+      "sha256": "6688d4cb09f836dcfbb4384e0fbc2cfa7ce512a9900e043faf8548666fab2d1b"
     },
     {
       "path": "indexnow-verification.txt",
@@ -1481,13 +1481,13 @@
     },
     {
       "path": "news.rsc",
-      "bytes": 21388,
-      "sha256": "00fac15d687226ddc446e2c8b4e8dd378e4b70b253cf9c19a377db1290dabac7"
+      "bytes": 23680,
+      "sha256": "cb3f3e5943605e5d74a35c09adf25772febcb071a4cb6a7436b625dfb0ea1ff9"
     },
     {
       "path": "news/index.html",
-      "bytes": 43937,
-      "sha256": "1c705e7a1b7f206a92ad10ade6304725a69238b166a086ad631557928c8b0be3"
+      "bytes": 48745,
+      "sha256": "df2297bae9aa141440a00c6f2ef3484b7f644747d8bac4a2e8443f15c5fe37d7"
     },
     {
       "path": "og-evergreen.png",
@@ -1502,1022 +1502,1022 @@
     {
       "path": "privacy.rsc",
       "bytes": 18914,
-      "sha256": "442a161a38bc0e4b5a8b237a6fb80743352ae35a628f9b0d3c48e331bb46a4ea"
+      "sha256": "56cd4ced101a1e6f9524ac5b2bf51cfa744a21f4d3acadc29e891fa882aadd20"
     },
     {
       "path": "privacy/index.html",
       "bytes": 38349,
-      "sha256": "bf9dc7f76d7a06ea614b4d214fcc69e17e08aae8846d2cb05d0bdfa4911294bc"
+      "sha256": "99d618d44783c7342b87ffaec835d766aa512233ecef0d791dcbfe1e5e6462e0"
     },
     {
       "path": "projects.rsc",
       "bytes": 20097,
-      "sha256": "f45529d3ce25628b63197e1d5ba018aa137d861c7a24b4df5523b90c8e264e5e"
+      "sha256": "faff143a5dd2fa81cc8dfd134b01d03371bd0c63cb892265fc572f7eb0bacbaa"
     },
     {
       "path": "projects/index.html",
       "bytes": 39399,
-      "sha256": "99f0d4d9855c5536bc5b27a6d2f9cafe96e9069db74f1a25ff485f0d7d465318"
+      "sha256": "f44cd237a5980fb1086d0b4dba757fffebd8972371c7363b709c618ef2c0f06d"
     },
     {
       "path": "publications.rsc",
       "bytes": 272703,
-      "sha256": "9031a7f3e81121302c98941d71a101b70270abc430c5f5750636f8e0799757f8"
+      "sha256": "63676920c76406f31cadc7eebcc580d0b368bba0409ba81b733cae60f722dc1b"
     },
     {
       "path": "publications/book_chapters-1-quantum-computing-for-smart-.rsc",
       "bytes": 31202,
-      "sha256": "ba06be2bc7a9357185a7356fb0dea3ace548298abc1d79bdf89535880c742042"
+      "sha256": "80780d7885f5158b825cf1dcfc833ce61c399c11e49a032a5cae3ed34bf1ef9c"
     },
     {
       "path": "publications/book_chapters-1-quantum-computing-for-smart-/index.html",
       "bytes": 65111,
-      "sha256": "95ac0a7f8abd80d7b4efcb575278706d47c96dff0ba7bf0d0136125e08e07ce8"
+      "sha256": "bc377fcf8aef3ffd53b8ea3adf79d411e0b2313edba1cebf55d9fef0d8163995"
     },
     {
       "path": "publications/book_chapters-2-a-mobile-health-application-.rsc",
       "bytes": 36048,
-      "sha256": "a1b260129cb66621ab550c845e4f3b98dcc11b44f1d745a667939aab1dc25cc3"
+      "sha256": "a5208d1f5268673e7ae3de5cab5d966fb93215448335098ca463911a0d864129"
     },
     {
       "path": "publications/book_chapters-2-a-mobile-health-application-/index.html",
       "bytes": 78052,
-      "sha256": "cb7af465cbbdccce22a56331a1a3ae3d90d9cf3886e5132e7353ecbfccda5f12"
+      "sha256": "bc5d3d1acb0d1a5509d11fb805c13af63c11902099c9636490024c03e562f247"
     },
     {
       "path": "publications/book_chapters-3-a-handbook-of-c-programming-.rsc",
       "bytes": 24607,
-      "sha256": "4460363a210c373fe7e3a3165df57d77a03b05ad3fced7f2ff447340a66efcdf"
+      "sha256": "a577f02334ed8c269db0bc535ef565f457d43b6f59623e17d3e498ca0987f9ab"
     },
     {
       "path": "publications/book_chapters-3-a-handbook-of-c-programming-/index.html",
       "bytes": 49865,
-      "sha256": "2f449cd22443d95bbb60fcc6f752a8268423ffadc628e25ddbd0c6f7be692af3"
+      "sha256": "1cd01616357c3f0a251eaa5decdabe4a21c5eb20f3c9f3384a31ccd19fba298c"
     },
     {
       "path": "publications/conference_articles-1-agentic-ai-for-eeg-based-bra.rsc",
       "bytes": 34112,
-      "sha256": "7b0bfd4f53265d3fe831c886acd904c2bedd343dba7af7f94c1157978f928a79"
+      "sha256": "60cfd74d1ae6029ae777cf6695d7b8ce6fe69d618330ac9dfd2e03d90894dbd5"
     },
     {
       "path": "publications/conference_articles-1-agentic-ai-for-eeg-based-bra/index.html",
       "bytes": 72058,
-      "sha256": "33b3c9e7f1b0af8f8fca44b091ee13b06ec4649920f1ef9483ae80e627e73455"
+      "sha256": "a6e8425ded2c967c89dd3b4f0e74d6d7de2769fbdddd4c9a8dd0935aa74efe8c"
     },
     {
       "path": "publications/conference_articles-10-towards-a-multi-model-compar.rsc",
       "bytes": 32588,
-      "sha256": "b3a15cb7d41e2a6318ce7c86a284951593af24db6ee47b5f5370b9fce04dae11"
+      "sha256": "cf15b94121a86df79a4b7ff028a17c3c7ae2c2bc09b2a3a03cab53bb9efe5f12"
     },
     {
       "path": "publications/conference_articles-10-towards-a-multi-model-compar/index.html",
       "bytes": 68069,
-      "sha256": "2b483debfb68f1e6313491215cebc94be575c16a7fd9ce9b40810a1e64d03001"
+      "sha256": "9dd1a524d4f439f06b374b0d6cad23f23a4245a813096c8eca09785accbe94cb"
     },
     {
       "path": "publications/conference_articles-11-a-comparative-study-of-class.rsc",
       "bytes": 34824,
-      "sha256": "dd47e3809d633521e261b78b98c29108a73311a8e522a69c596515b98b041a3e"
+      "sha256": "793edb42e0ea56851f3fb23415a830dbb49389b49598d40e917d39b65c9cdfb5"
     },
     {
       "path": "publications/conference_articles-11-a-comparative-study-of-class/index.html",
       "bytes": 73796,
-      "sha256": "37bcb18e7ac1475dde9be786a71e2f65f063f5064ee94bfb126a3438beef051a"
+      "sha256": "68dafbbc33dedb1335444d2590f1d66c4610053d943d358d382d5489eaf1e9c0"
     },
     {
       "path": "publications/conference_articles-12-natural-language-processing-.rsc",
       "bytes": 33818,
-      "sha256": "c8e03dd8fc66a79a53e2f22c5b831af53bf493f60425901ffa1af559d1044dbb"
+      "sha256": "6dd161df2eb8199512c9977f5655901611b27e122e73629ecc7e69b32df87b66"
     },
     {
       "path": "publications/conference_articles-12-natural-language-processing-/index.html",
       "bytes": 71173,
-      "sha256": "4c4bc1ea352a2af89330769ff6977be3b7d5300175f8c94e52a0f46d9c6e390f"
+      "sha256": "31ee065ca76a0a64a8fb1a2d3b0b4bcaabf1436171dac3274a9aeb2cc0702021"
     },
     {
       "path": "publications/conference_articles-13-cfscare-ml-based-activity-mo.rsc",
       "bytes": 34395,
-      "sha256": "602c93ecc6317dc9fb13c5a451c72686527040ad93efc5163fcc5455a2f3363f"
+      "sha256": "0f6894cc5fd0634da4ebdb2272a8399a42de579e84d3e0a2cb0c9b128ad326e2"
     },
     {
       "path": "publications/conference_articles-13-cfscare-ml-based-activity-mo/index.html",
       "bytes": 73225,
-      "sha256": "79c21185e0f92c99db460d328a00eec51187f1229cf449eb9d0088465e57b46e"
+      "sha256": "26739c626ff12ad4087f2f9ec946c1261a1bddb0e56bbce281e7aa7f5c68e5c6"
     },
     {
       "path": "publications/conference_articles-14-identifying-medical-concepts.rsc",
       "bytes": 34603,
-      "sha256": "e8edf80fe9bfbd4d599a2b479f8af2191e8577978035e37918a14e06bba4b8a5"
+      "sha256": "c26bbdc42d3d8dfe0d548a60dfab50c6f3e04acf4585e867f7457631fb11125f"
     },
     {
       "path": "publications/conference_articles-14-identifying-medical-concepts/index.html",
       "bytes": 72794,
-      "sha256": "70977b155d70c233e128e4d7a112957868ea6bbab2eb8cdccc56c2e98fad11a6"
+      "sha256": "e96c026cf34cdffae39040960f9c7ae7dc4be0908cba8f3728c61b9f76725d33"
     },
     {
       "path": "publications/conference_articles-15-ml-based-chronic-kidney-dise.rsc",
       "bytes": 33019,
-      "sha256": "4d6bd79e38bcb7222b66a9879a63de8401c42d85441d12e1c4ce4c88e5f792f9"
+      "sha256": "970f1e99e291c83477d617cefc59fe0445585adf0b285e6e911bccc12572892d"
     },
     {
       "path": "publications/conference_articles-15-ml-based-chronic-kidney-dise/index.html",
       "bytes": 69828,
-      "sha256": "1da799434118a23966773aa236282633b627e9c4a58ea62b231f87473b7ce6ff"
+      "sha256": "b6a7737658bcc624c76810a64b3a4010a8779b51ce1b5dc216e8e866647d955c"
     },
     {
       "path": "publications/conference_articles-16-a-chaos-based-non-linear-ana.rsc",
       "bytes": 38209,
-      "sha256": "80d5da56a89a73a01fc8a4d3a8b32a03f33922066f1bfdbf1f809e67ebfb2627"
+      "sha256": "eb5a9caf992a3647eb67f2edacd97e7c309c5a7459739687964b50e0204ac2be"
     },
     {
       "path": "publications/conference_articles-16-a-chaos-based-non-linear-ana/index.html",
       "bytes": 82889,
-      "sha256": "21b2722c28487070a444d299b449e48df18b3177c741f18461a4d2bdbd53f0f9"
+      "sha256": "fd162795dba605c3e55a40512ac2b78d78b3113c5b4cddd1e8bb763879bc4e76"
     },
     {
       "path": "publications/conference_articles-17-competitive-state-anxiety-in.rsc",
       "bytes": 30500,
-      "sha256": "2b3769989b7df7f13b7e21d16c4c39ef9204bc1f6685e515493428277c06fc15"
+      "sha256": "b74f8c202faef1e629cb56ac0786d829a642d625d3206317dc7cf0c5ea8a83e0"
     },
     {
       "path": "publications/conference_articles-17-competitive-state-anxiety-in/index.html",
       "bytes": 63328,
-      "sha256": "b6f5921cd12178968f391708f7dab9a57e7b3858bcebac1640b92637255a2f04"
+      "sha256": "dc4896438da49876794b6823a276ea701d70012092c696e90436eca711759c98"
     },
     {
       "path": "publications/conference_articles-18-towards-developing-a-mobile-.rsc",
       "bytes": 31363,
-      "sha256": "b86dc66a90326c275dabe566e36edc82850aa0580a59937bd78d03203acc9dfa"
+      "sha256": "f4ec7e623f55bd22d7153c92d9eb8b32c5939c353c208d63f055a49d5148dbbb"
     },
     {
       "path": "publications/conference_articles-18-towards-developing-a-mobile-/index.html",
       "bytes": 65212,
-      "sha256": "51bdc86922eda3ba89b19f4504494b2846310db7d2495c0de98ef64d6845103c"
+      "sha256": "89b316bda8bc305583be230d6cd5410ab0a82442550a11b2ee0270a17bb5324c"
     },
     {
       "path": "publications/conference_articles-19-a-comprehensive-survey-on-de.rsc",
       "bytes": 31004,
-      "sha256": "c9d6071e13bd77dc224b38b0678c7bf9000c202d0f216c51314b37aa57d3ed16"
+      "sha256": "4cf428b8b869619cf1925fe4cc6e3bd782e7cf4a82a20094a758da3c10dad608"
     },
     {
       "path": "publications/conference_articles-19-a-comprehensive-survey-on-de/index.html",
       "bytes": 63775,
-      "sha256": "92555da0b68e7c7bfc69dbad2e79118821bc659e6d84bcd971017ece8a4edd41"
+      "sha256": "48d8d741d6c4b9cca759b9f420f92c401c2a022add84da9dafb15227c7a4f970"
     },
     {
       "path": "publications/conference_articles-2-ddream-a-smartphone-based-co.rsc",
       "bytes": 32969,
-      "sha256": "b4bc66299cfec500634d3942e593aee62529a44d0ddc40ce1ee7ae57583e01b7"
+      "sha256": "cc25117b1012b3e3c958348565a78fddff524236e8fad54a95cd1a283a8d7f1e"
     },
     {
       "path": "publications/conference_articles-2-ddream-a-smartphone-based-co/index.html",
       "bytes": 69237,
-      "sha256": "e183db606e0fca1580c9013cb31e16a7759768d34b0a6d9c1173920e9866d8ec"
+      "sha256": "274c4f64b012a4637848794c3135b41be1b917f38dc6dace1faf7cf92e936a7f"
     },
     {
       "path": "publications/conference_articles-20-a-comprehensive-study-for-pr.rsc",
       "bytes": 31231,
-      "sha256": "8eafe449568c48c1bd183cc1eb534119fecc81e3cb8eec12bf54321823c88712"
+      "sha256": "baa8679aa412bd7a611888cfb97417f9b3ce93fb66a5614782308693ef8144c8"
     },
     {
       "path": "publications/conference_articles-20-a-comprehensive-study-for-pr/index.html",
       "bytes": 64793,
-      "sha256": "cacac539dde758dbe2e3f2f87ef92806381c78a035002ef37927614a55bcada5"
+      "sha256": "4137adba7f7a472f2d094996ca693ca19b35d8d41cd08981c5e61d303641fc70"
     },
     {
       "path": "publications/conference_articles-21-a-survey-of-conversational-a.rsc",
       "bytes": 33182,
-      "sha256": "8b65a261a30bf7f5b75894ef59d2fd01e66b34b6bc73555f110d4cc52a64e0ce"
+      "sha256": "fa4843f8ec1c666aa817eb95cad30904338e4b9c4880a59638521257e262d2c7"
     },
     {
       "path": "publications/conference_articles-21-a-survey-of-conversational-a/index.html",
       "bytes": 69419,
-      "sha256": "36409338db060dea9572e62f7ef5a22b6815db943bbe3cd1de3621ca59380fed"
+      "sha256": "41704148d17ad3445c847194dbadf3cc38a7bb81970ff9bc15e1af4d9165b884"
     },
     {
       "path": "publications/conference_articles-22-predicting-and-classifying-h.rsc",
       "bytes": 36159,
-      "sha256": "41b9eb05e6885877434fbd176f3d2c3e0a2803bbfd796b89c5c637c270395197"
+      "sha256": "5029ccd37ab5daf786ab74136d3d26fa27990410e2da312097c19ecad9528c06"
     },
     {
       "path": "publications/conference_articles-22-predicting-and-classifying-h/index.html",
       "bytes": 77643,
-      "sha256": "c2492a63a3bd3298af6c877c87a5e4c27db6254eb537ee979d64df3631715c9b"
+      "sha256": "40aac3020d238051dee16cb54daddb74eb7c7768572f33b485e71478f9bfaf7f"
     },
     {
       "path": "publications/conference_articles-23-umls-based-approach-for-deve.rsc",
       "bytes": 33625,
-      "sha256": "37eba599a6846db51b9fa4a143bcefdf03190ab8a38702162ff16358472690c1"
+      "sha256": "0d7bfad0a63ae42f40f4a2f31093783c6555365cf4d065c251b779905c5b7e61"
     },
     {
       "path": "publications/conference_articles-23-umls-based-approach-for-deve/index.html",
       "bytes": 69894,
-      "sha256": "86e60f556e20324574149ea9e953e99d529b06f47f2add6445e70610b82d87a6"
+      "sha256": "0d3d0fa32329681176c4a8b593a907bc3d0f1caa7f41f8352a601b942703b823"
     },
     {
       "path": "publications/conference_articles-24-potato-net-classifying-potat.rsc",
       "bytes": 31587,
-      "sha256": "039f07581511d630f97024accec42d62b8a44c48a306a6f61626793cad6aa031"
+      "sha256": "8f9b1359826a3369343733924d80687e13eefb25dbfc2f0d40e538bee5212f27"
     },
     {
       "path": "publications/conference_articles-24-potato-net-classifying-potat/index.html",
       "bytes": 66870,
-      "sha256": "8779d4869995a5ec4fbd32340e5290843527026d82876502549c1d6e07aff4e6"
+      "sha256": "2d17e689c241d5b5082e69fb3701eb617b28f1d8d57091b025b28c1339ea7bdc"
     },
     {
       "path": "publications/conference_articles-25-a-mobile-health-mhealth-tech.rsc",
       "bytes": 35871,
-      "sha256": "3117a80386219f07814bab1f6ef530a743b7d6b4b5c9bee2e5518a7052751b47"
+      "sha256": "7e4d9af6d3fe679ab6f28b2c8af622cffc12fd0efaa1d48aa2eea881caab1e40"
     },
     {
       "path": "publications/conference_articles-25-a-mobile-health-mhealth-tech/index.html",
       "bytes": 76919,
-      "sha256": "df095e93c59c178934adc7ffba8a21544840177e518d3fb099239ad5a573c090"
+      "sha256": "b499a089174175f5758a003dcd0c3ba68ae40ab1bcda0867a2ecfec295494e31"
     },
     {
       "path": "publications/conference_articles-26-classifying-gender-based-on-.rsc",
       "bytes": 32656,
-      "sha256": "42ddde5eec012839744d66b4cf05a7cd0426ee5fcee4e6506f8aff5840e704c9"
+      "sha256": "b5e24edf2ac5c57fa99e39bfbd6ef509bc43f3a7c71a3ff07a965d06dbb8a696"
     },
     {
       "path": "publications/conference_articles-26-classifying-gender-based-on-/index.html",
       "bytes": 68736,
-      "sha256": "7456bca2f45107e05fd3cffbba04654f3f39efa84b1b63297a7ebc7998e5cfd6"
+      "sha256": "6c558d060cb7de7c7586af46fd88a19b680fbc9e133677a7a015c0707d0caf58"
     },
     {
       "path": "publications/conference_articles-27-a-stupendous-statistics-on-t.rsc",
       "bytes": 32908,
-      "sha256": "e57c044ba8444953eb4b0710a4a437ebaf7075b5523bd8d9d6a9ce9561e1a1d7"
+      "sha256": "c06bafd40b44b7a54b2b96a4c8c2d46570498aa45fa30762ed9b282931b7d6e9"
     },
     {
       "path": "publications/conference_articles-27-a-stupendous-statistics-on-t/index.html",
       "bytes": 69966,
-      "sha256": "f8d1c75a60875281564ac82a4e3436d762391c6bc85b2fa0ad43944cd065bde2"
+      "sha256": "9e5d2e738f28a85aa518e95b560c7fccefa6185dc9c5c461f33c77c8a0904ab8"
     },
     {
       "path": "publications/conference_articles-28-towards-developing-a-voice-a.rsc",
       "bytes": 35305,
-      "sha256": "dfe38c0257262a30adb73411faf2e998226846f8bfb21b04cf1be0a12c26c5ea"
+      "sha256": "399bced2c582a6a37ae9e2b1e27ffec6d63b048fdf68c074f7a814e8397d428c"
     },
     {
       "path": "publications/conference_articles-28-towards-developing-a-voice-a/index.html",
       "bytes": 75042,
-      "sha256": "a0f831506b178dd2ed5c6d2ac9ad7008763c55f5d387bfcb39eb514861a40dae"
+      "sha256": "0e01b9c2b492540994c0a786cb38112ac2fd9b332a08b9a496cebffcd0c38392"
     },
     {
       "path": "publications/conference_articles-29-towards-a-survey-on-universa.rsc",
       "bytes": 37878,
-      "sha256": "9aa9fdfe9224dfa18e10d35f768784ea93b0e1f5af564e96ef7dc9a3ac78c464"
+      "sha256": "2fc6f09dbcff81b5e82e9b75be8468482feb1b92373d8a41c4e47ceb415d1c85"
     },
     {
       "path": "publications/conference_articles-29-towards-a-survey-on-universa/index.html",
       "bytes": 81836,
-      "sha256": "6aa47b519a04de7f660ba2aea2e21e75a585ef49c19b129bbfd836c104fe715a"
+      "sha256": "075b16ed16e18c06af582e68741622193f7ab6f8e6ff6cd0ab64897048c0042d"
     },
     {
       "path": "publications/conference_articles-3-a-survey-on-non-invasive-com.rsc",
       "bytes": 31300,
-      "sha256": "c7b4d973dd00ca6f77ccb4f653a8b2834a51d7794e3fd3509d2fcc6d10869da0"
+      "sha256": "d1937459ed0a48b9f54f3a1da054e87859deb4973157017710d3563f81338940"
     },
     {
       "path": "publications/conference_articles-3-a-survey-on-non-invasive-com/index.html",
       "bytes": 64188,
-      "sha256": "4202f38d68ffb97c580c01b9e5a6ff0c3e4da795506845f4aa78b585664c27bd"
+      "sha256": "71c3acc63ebb006d50ee2ff1ee33ad6fdbc76f902cf926107496e7961f13b2d1"
     },
     {
       "path": "publications/conference_articles-30-mpreda-a-machine-learning-ba.rsc",
       "bytes": 36801,
-      "sha256": "c3ffcb0779a22b98175323d3e05c817942bf70d9a5b260af16166eb908f9bcf3"
+      "sha256": "2b80b65c1438e66100bd083e088181a24e5a54255d6cbf4925b51979fe74bc70"
     },
     {
       "path": "publications/conference_articles-30-mpreda-a-machine-learning-ba/index.html",
       "bytes": 78954,
-      "sha256": "e9fe7105c6eda417610ce33820da5ff070c462643897b637b13bdf7bc5d3d418"
+      "sha256": "b73d34ff9bc00d899eb675fbf2b3b9c5a542b4ec06ef794378d3fee2f4292bb0"
     },
     {
       "path": "publications/conference_articles-31-towards-developing-an-emr-in.rsc",
       "bytes": 34470,
-      "sha256": "e67cdb6bb3cf52c11172d128a2d08335cc88afa2e34113af4b3420e49248161d"
+      "sha256": "587a32fb8faf3ed3d27d6bcf04064062b4fe77a47b21f80eb148045508f90405"
     },
     {
       "path": "publications/conference_articles-31-towards-developing-an-emr-in/index.html",
       "bytes": 73107,
-      "sha256": "4c90ebd56fe617a46c38e168e83140496a311927891d24cb1b100d32dffa62ec"
+      "sha256": "336d934ebddbeb0669e9e82b60be6d4d78f3198af69804f3b6f777bb8282e845"
     },
     {
       "path": "publications/conference_articles-32-an-automated-approach-for-ba.rsc",
       "bytes": 32764,
-      "sha256": "094793e7b7188a7d401f172621feb3b468f60cfb33539df702a3deb61b4893bb"
+      "sha256": "04ef2849e2f73781b47a8986ed4e0cb27135e6587b1c83af68d84df6594424ec"
     },
     {
       "path": "publications/conference_articles-32-an-automated-approach-for-ba/index.html",
       "bytes": 68559,
-      "sha256": "3354c0d4fb87611de178774f8c611819d3c9039d69272f1cab89bbed910df5fa"
+      "sha256": "ea4c2411cdb4ea701a07cc8380dcc4a5495f638a4b691d0bda087f2f68b80c52"
     },
     {
       "path": "publications/conference_articles-33-skin-disease-recognition-a-m.rsc",
       "bytes": 30703,
-      "sha256": "9cf5fbffa90646831b05bab264df3e1adfc401d9ffdf0708c03a2ebef4b5d647"
+      "sha256": "cd466c48a1873b9533fa330ab624b4e76202bf651c54d7a335e776c5d45d1eaa"
     },
     {
       "path": "publications/conference_articles-33-skin-disease-recognition-a-m/index.html",
       "bytes": 64612,
-      "sha256": "c61bacda06e4b5e818992821de019131ca300887a26938735e862864e8484d0d"
+      "sha256": "769a59c009b9bc1a9c3f7c7203c4cb4decad6b96b1ae17c5018f7b742707eda8"
     },
     {
       "path": "publications/conference_articles-34-pr-seo-an-innovative-approac.rsc",
       "bytes": 28391,
-      "sha256": "2a798ccacc2a3be6a602ecbaf437787ac124fa3647a9b6c56fd20d2b52d04c81"
+      "sha256": "5bea38c0fb006ce497064a05e6b3fa070f6043c94ec0bacb3aae26c2d7dff231"
     },
     {
       "path": "publications/conference_articles-34-pr-seo-an-innovative-approac/index.html",
       "bytes": 59441,
-      "sha256": "8eb8bf8884fcadff3f28e9b69dc6b0a8cbebd8273ec123535787c54761afd677"
+      "sha256": "d93d2ba7b773ba629f27dfc18dbde83357dd8969997f68ecbd9de33c1c8ba238"
     },
     {
       "path": "publications/conference_articles-35-sot-an-application-based-res.rsc",
       "bytes": 30225,
-      "sha256": "899b209fbda22d3e38845c22d6605073c795bc668f714d3242ab0feb43c04bf4"
+      "sha256": "4f9f858a28c011cfc72b39f3ad586d5a93f36b1b130ccede07cd407383d148d9"
     },
     {
       "path": "publications/conference_articles-35-sot-an-application-based-res/index.html",
       "bytes": 62667,
-      "sha256": "e9672bf1293d1555ee8cf106c5f600ec5cb96dcfcfc7e9884e3e8707bc8b7d77"
+      "sha256": "ae7433b02b69ee7b5690d21ba4fd0b0d8bebfbd16ec83df6f7ac0bfe9095316f"
     },
     {
       "path": "publications/conference_articles-36-towards-developing-a-mobile-.rsc",
       "bytes": 37940,
-      "sha256": "f41227def58898b5e72d529c556a738e6d31fae977b749c92d8e50bf3dedd1cd"
+      "sha256": "af02218440ebdfdad0cff8f406f6b5d5956d27839d3abda731ab66af3da48224"
     },
     {
       "path": "publications/conference_articles-36-towards-developing-a-mobile-/index.html",
       "bytes": 82042,
-      "sha256": "14291c1406c938951c678bf1268353d687b3db89f9a4869242549121ab4d6264"
+      "sha256": "0c925810bd5b4d5c2f9a0461a27c18a950200c08d8fd635d9fbae461d0317295"
     },
     {
       "path": "publications/conference_articles-37-effects-of-social-media-use-.rsc",
       "bytes": 32555,
-      "sha256": "15f077627e7e548ec3cb81ea4893e245a6fa45dc424f00c3b6543f3c8af41721"
+      "sha256": "8eb225c6a62a75ddc2d2e15d944f15909b0b9df07309c729cac09443d3a04a28"
     },
     {
       "path": "publications/conference_articles-37-effects-of-social-media-use-/index.html",
       "bytes": 69213,
-      "sha256": "e25802147e9ac66e4bd74d55284bb805803d7657d2dd51448d67d924b1de8508"
+      "sha256": "51fec094656aafdbc0396eed74df497da34bd17dfdb441fab62d214be14a4b5e"
     },
     {
       "path": "publications/conference_articles-38-rbs-a-new-comparative-and-be.rsc",
       "bytes": 28347,
-      "sha256": "44ad06aa7320b3099be17b5ca3d2eeb9770a8eb6b9430174b7487a5a3b64f7c3"
+      "sha256": "0839e0f4c16b6813ff0a27fb39cdd32f85e2c5184e5a4f339d4e94eb97cc8731"
     },
     {
       "path": "publications/conference_articles-38-rbs-a-new-comparative-and-be/index.html",
       "bytes": 58947,
-      "sha256": "dd7f90f53e0bc2be67da57c628089c33412febc987ced98fcec938c42ca6378d"
+      "sha256": "5f23d6dd366a97d24e239e446c6587a1064d9c11a58689bc133d84e3f1049cff"
     },
     {
       "path": "publications/conference_articles-39-a-survey-on-realsense-in-con.rsc",
       "bytes": 29978,
-      "sha256": "3d6b470223873be94ae640888fe63e92d2677fc6b4e41b6854da16f0cf965a9f"
+      "sha256": "9ab1270e8946f507c7424fb413266398c916e9517c15fc8c9576392db6468575"
     },
     {
       "path": "publications/conference_articles-39-a-survey-on-realsense-in-con/index.html",
       "bytes": 62506,
-      "sha256": "45cbf064b6ecabe52af3734b14f80e82cee9c13feb4f34481227a84c35777d4a"
+      "sha256": "834478dd64f11a2193a146565c69634dd5f084bca4d6671d86d35c70c599db8e"
     },
     {
       "path": "publications/conference_articles-4-fedhemo-a-federated-ctab-gan.rsc",
       "bytes": 35523,
-      "sha256": "377659bf8444572cfb7746cd02356a6076c64425bc2e409fdbcf4b8745c65d2a"
+      "sha256": "43e6bff58a4556ebc623ee7aa98432ee7f667046a010c5fe19ddd878914a8497"
     },
     {
       "path": "publications/conference_articles-4-fedhemo-a-federated-ctab-gan/index.html",
       "bytes": 74528,
-      "sha256": "1fe2a5dfa333eb568b36042a007832860ab5c2542e8bb1405988528b4d04f2be"
+      "sha256": "1cea99352f043b0f98d06e15dbb01f00001e16a18195b162a7c2bf5fb1841bf3"
     },
     {
       "path": "publications/conference_articles-40-a-proposed-continuous-auditi.rsc",
       "bytes": 28334,
-      "sha256": "c3043021e655b16d6a62a4a70d08c8d729afc7aa8f4239509b07ee4de51e1803"
+      "sha256": "299f70c1a0ac546396c99066f12b5e1eea29fbc829d4dfa30165faf6fad252ab"
     },
     {
       "path": "publications/conference_articles-40-a-proposed-continuous-auditi/index.html",
       "bytes": 58350,
-      "sha256": "4a9227d1f3f9d2cdcb00ed3b6227fb4dc1d8de6d7c05c3653637eba3a2291807"
+      "sha256": "b6afcfd5d0251ab662b51af2f5b310598a5e1baf5cc9dbe3b8d0ed9e9907c084"
     },
     {
       "path": "publications/conference_articles-41-an-approach-to-study-on-ma-e.rsc",
       "bytes": 29604,
-      "sha256": "07f8831b781e4d41d9ac9417970b0591ecddc359b9a405e615dda767cf5759de"
+      "sha256": "7a58d92a41401371539b184815767c239a0e174dc3beb3c510872d7fbedb3ca1"
     },
     {
       "path": "publications/conference_articles-41-an-approach-to-study-on-ma-e/index.html",
       "bytes": 60759,
-      "sha256": "8e45ce3c8c4c9715afb55da6fc39bec8f1b5edc493a6f12ca6fd1dd379912e27"
+      "sha256": "2c3972928aeece30617c2ae26a7e8a72554dd7a2c461a62ee895925762de2d8d"
     },
     {
       "path": "publications/conference_articles-42-an-approach-to-study-on-time.rsc",
       "bytes": 29379,
-      "sha256": "ef1fc2793df6a26e44088362c9108adaae84411c93d980896a9a26eb3b0ecec8"
+      "sha256": "7dd4e01a849b725d221349820a937f963870016a59c398b53615455fb067b688"
     },
     {
       "path": "publications/conference_articles-42-an-approach-to-study-on-time/index.html",
       "bytes": 60763,
-      "sha256": "7152fabdcea3644fb058d9bdb33628a4ad35252b4d7128f01f43737e1d29c636"
+      "sha256": "39783984602abb79984caafffbd5ea3f3b8e9ab428e5f3cc47666fc3f6616d76"
     },
     {
       "path": "publications/conference_articles-43-an-innovative-data-mining-ap.rsc",
       "bytes": 29486,
-      "sha256": "2188842597c13ee9586b9c2dc96f47faf526838afaa049c999986c0972a99e76"
+      "sha256": "199e49e5158555cbc3dd6e32f5f1632b0f384808b5839954e52911c1491ded06"
     },
     {
       "path": "publications/conference_articles-43-an-innovative-data-mining-ap/index.html",
       "bytes": 61498,
-      "sha256": "090c674032dba25a51a0dcadbf0b296c319c79ec821c7344ee21fb8183ffbca3"
+      "sha256": "11b269295f30e6d4d1bc752f41affefcd55c9e029dd34ca29d68d51577e34971"
     },
     {
       "path": "publications/conference_articles-44-a-new-stroke-matching-based-.rsc",
       "bytes": 31569,
-      "sha256": "a39c275000ffd138a2a0d32d2d956a792a7999ad393facdd4f840671c7ebeb30"
+      "sha256": "7fde8aa772d963d87cab5d94757c4d03c0bb003aaf7bf75aa87afb2084d2c626"
     },
     {
       "path": "publications/conference_articles-44-a-new-stroke-matching-based-/index.html",
       "bytes": 65290,
-      "sha256": "7e66bee9cf4e162389f2ad7b73e224d114c2d72e50be689ac31aef602f504c7a"
+      "sha256": "e4ae595ccaf94af0d6e7e93cc902e845af368c261477b4aea6106ca43364cecf"
     },
     {
       "path": "publications/conference_articles-45-a-new-verb-based-approach-fo.rsc",
       "bytes": 30760,
-      "sha256": "dae7ecf8568c97a8828c9993d14e59f022cf70de14633c4502f2c26edfed7628"
+      "sha256": "07610c88851423e1a098ec6c14e867859100d908d718bff25fd0e2d5e93cd46c"
     },
     {
       "path": "publications/conference_articles-45-a-new-verb-based-approach-fo/index.html",
       "bytes": 63340,
-      "sha256": "5a46323c187ae01091a2092c29061fbd1a8f7224aafbac8a40b7cd21b36f0738"
+      "sha256": "5491e3b8fd938d748c4fac0d7e7539fcba19e07b6138e76e81f1cf7f0ea27a86"
     },
     {
       "path": "publications/conference_articles-5-performance-comparison-of-qu.rsc",
       "bytes": 31852,
-      "sha256": "6843db24bfd797fe5026aebcceee5d935ce33222b69238c849741f1e57d0bfee"
+      "sha256": "dbf129fe326ea33123870d226a8a8ddcae01d1e1c01fb947945dfcb42600a70d"
     },
     {
       "path": "publications/conference_articles-5-performance-comparison-of-qu/index.html",
       "bytes": 66013,
-      "sha256": "e2e6a67b7fd6ae7aba4c26864ebdc24db7454309e12a81f9fc170b12f6a9ed21"
+      "sha256": "b47e31227d694d681e7a83f68da02afb373e8b5b61d63e7ea76b5aab8ffaa9b3"
     },
     {
       "path": "publications/conference_articles-6-digital-health-using-data-sc.rsc",
       "bytes": 30123,
-      "sha256": "c5e8796e959e80d777a5ba060dca83509a012a1732faaa72e9b491c3354bd14b"
+      "sha256": "668b70955c42869dd8f81329cd3d6337e7b085b8a4d69ee2fd369255c27e3455"
     },
     {
       "path": "publications/conference_articles-6-digital-health-using-data-sc/index.html",
       "bytes": 62075,
-      "sha256": "ef81451deaf68fdf4eabfe549ba04a5252053ec8508b29eab403e5ef58d35360"
+      "sha256": "7cbb862f7529c74f18814c6aa5617cba03b6cb11c22cff7b93de3cce0e06221a"
     },
     {
       "path": "publications/conference_articles-7-voice-activated-self-monitor.rsc",
       "bytes": 36835,
-      "sha256": "fd1cea5843e3b8a6297b1e1205a52c003702606538bf48e5d2fcd57a2c1920a8"
+      "sha256": "7c68da02cbecfc2e370ed372962f8d3784a2412681301a7f60cbd1e9b881495c"
     },
     {
       "path": "publications/conference_articles-7-voice-activated-self-monitor/index.html",
       "bytes": 79609,
-      "sha256": "fbb71a2c969ab9eb36a9d4f7306118589e610382d05c3d5053aa457560a2be60"
+      "sha256": "ead32a2fee5c6a682bb0834a69870a463b5abc1b5078ef1b0d7472d902387fdf"
     },
     {
       "path": "publications/conference_articles-8-mcare-integrating-mobile-pho.rsc",
       "bytes": 37796,
-      "sha256": "cefd12fc91fb4e4d663122f8d0fb293510595068a9d295fa32ceaf2df2418de3"
+      "sha256": "e41715d2b97142180b117fde5a30cbc99fd6e9e263c706c4fff0cffe35dfab24"
     },
     {
       "path": "publications/conference_articles-8-mcare-integrating-mobile-pho/index.html",
       "bytes": 82168,
-      "sha256": "dfec0a2cde7000098db4ea0131e81d43e7fab082c300286287f55f84ae4f7532"
+      "sha256": "4f5b2352ac29efc0898c81c50a53c257a6b11226d407a8a486eb600268d8c17e"
     },
     {
       "path": "publications/conference_articles-9-listening-to-the-brain-a-nov.rsc",
       "bytes": 37486,
-      "sha256": "4f62cb2223e2a6d5c669f4898fdd899490713072b4120610369d89b6812a212c"
+      "sha256": "138a58363582175932d020d240b2159ca38fa305d7b23d572f33ad34b8dbdd7f"
     },
     {
       "path": "publications/conference_articles-9-listening-to-the-brain-a-nov/index.html",
       "bytes": 80697,
-      "sha256": "436eb54dd51efd91d184f0ea17866ff20878d6be4a459219ee9f4651ab8178e0"
+      "sha256": "967bb3de64ab5e57cd7a194260d7832eac2c525e890e5b284dd3b32fccc03ec7"
     },
     {
       "path": "publications/index.html",
       "bytes": 554603,
-      "sha256": "6c8f4f78cddb3cff07608ff98c9f9305ff3b8d014b99cb1edee3b1bb84872f64"
+      "sha256": "426b0152f1726750b008fb8e679e643f3c554ac795c94e396bde4a778bf2eb33"
     },
     {
       "path": "publications/journal_articles-1-eeg-based-real-time-classifi.rsc",
       "bytes": 34752,
-      "sha256": "43c3d4fda5509067e3e21d07e2daacc939770d332195fec800119a50e84784ff"
+      "sha256": "fc8ea3fcc6f6641097a4b53b436ba76d795cb4441ca12719c9c58f777b99689e"
     },
     {
       "path": "publications/journal_articles-1-eeg-based-real-time-classifi/index.html",
       "bytes": 73438,
-      "sha256": "ac3944b8aa2ed5a47a18bed024f15c90ee3af27b5879e8098d9430084a8a7550"
+      "sha256": "179b0c50d8e97df94bbcf04deaccc7dd81079f695c4c293d345c1901e4a2226e"
     },
     {
       "path": "publications/journal_articles-10-a-data-driven-validation-of-.rsc",
       "bytes": 36263,
-      "sha256": "50db8a07c08a2bce175f381f0c3f2f22438746681411f1cb6fc540127df75524"
+      "sha256": "b6ef40f72a0a1d3f76d4f89460bf169815a5542c016d7e2f739c3330567a3e5f"
     },
     {
       "path": "publications/journal_articles-10-a-data-driven-validation-of-/index.html",
       "bytes": 77562,
-      "sha256": "42d6e381733fe06905035696dbe0041173daa829568e859f3ac73cbd2d4634f3"
+      "sha256": "c3206401b1165d30432344b35d15ca428c148ee2e91468af484e589b12966c66"
     },
     {
       "path": "publications/journal_articles-11-an-mcare-study-on-patterns-o.rsc",
       "bytes": 37123,
-      "sha256": "a7b636593d1c14c2e3a4b949ed6880519d2c48b31aca9d44098343611467c40f"
+      "sha256": "60f087da19bf8ea5750fb3b73ff085a7039dabe50298edf47e59439a6e517854"
     },
     {
       "path": "publications/journal_articles-11-an-mcare-study-on-patterns-o/index.html",
       "bytes": 80019,
-      "sha256": "546565341221e650d14a943586935fd14aa27bc6541e8cd2ff3cf27ca679d8b0"
+      "sha256": "beb6c10f96c02fc600fab6a107e0542eb093bf72cd67a05e4ddd52efc88161f8"
     },
     {
       "path": "publications/journal_articles-12-informing-developmental-mile.rsc",
       "bytes": 41655,
-      "sha256": "0308333290d67452b7b6ba6b829899388ef3e7b810853c18e0bafbfc5fb35c8e"
+      "sha256": "b8ceef8ee8fa1e3a3d50569b86414c3017d0e1a4843088bb33bb12ddd4ba82d4"
     },
     {
       "path": "publications/journal_articles-12-informing-developmental-mile/index.html",
       "bytes": 87001,
-      "sha256": "483ae138eaa8dc75b010a6def186b8ecfd38ece6d70d14c6cffc411820dc6044"
+      "sha256": "647129accd7c3670cb7f1bdefbd05b79be50c1a96e1c25efdd4d80762c57a36a"
     },
     {
       "path": "publications/journal_articles-13-grant-report-on-mcare-mobile.rsc",
       "bytes": 39073,
-      "sha256": "11a2e1f181d942ce9204cc8b91699245f7ee4e1697e5faf27df7b9176f7b153f"
+      "sha256": "82cfc7c193baf3587239acec0c4495846688d83d9448b00bf0519b1c0796f120"
     },
     {
       "path": "publications/journal_articles-13-grant-report-on-mcare-mobile/index.html",
       "bytes": 84891,
-      "sha256": "6081c698d699a3d6d76153ecd4f11bae3a0c467b1ad44863271e9145dcabcd0b"
+      "sha256": "85b7ce8d132178ab1ad8a33dac7bd5c62865e887214d26666cb20f39c3938ab5"
     },
     {
       "path": "publications/journal_articles-14-pvbmt-a-principal-verb-based.rsc",
       "bytes": 31736,
-      "sha256": "29e169c6a937332e7ea5603bc4133ef626425cd4528d2e4c3dbb67d80828adaf"
+      "sha256": "a37aea354b6368c8667be516a67e66df384796dcb9f0ccf1df6812345e98b801"
     },
     {
       "path": "publications/journal_articles-14-pvbmt-a-principal-verb-based/index.html",
       "bytes": 66047,
-      "sha256": "62239dd6936232ebbd3c7b53e65f85a3bf3b2e5f358246b1b3834d9c600bbcc1"
+      "sha256": "be209b17242af222655e11bd79bb3b559850ca49e0ca880c9103fc2d6d7cd4cf"
     },
     {
       "path": "publications/journal_articles-15-numerical-solution-of-mixed-.rsc",
       "bytes": 29567,
-      "sha256": "bcf35ca0dfdd21c280eabf278edcf6d32ad99f89b0adcadfab8ec4eb3e594294"
+      "sha256": "d02ed71c572fdebc3233f971f450513c1872d11173746a6fde37e878755ef08a"
     },
     {
       "path": "publications/journal_articles-15-numerical-solution-of-mixed-/index.html",
       "bytes": 62381,
-      "sha256": "b6cdd3adec1ecba39e1b3985d170f82afbbf9813921ab4f697a52da50bca2a7b"
+      "sha256": "877cea51d5aeb0601275dda8f75ce7699dc3a9bc1f69c1ac9bcb04f393e0ef4d"
     },
     {
       "path": "publications/journal_articles-16-overall-workflow-deep-learning.rsc",
       "bytes": 31733,
-      "sha256": "096c509917d6df3f93fde17a21bf906f0dc1a708d30b499702e00eaac57163b5"
+      "sha256": "4c9882f8807fd3165a106907ab15e63fee30e70f817671dee5e6c43bdb3195ba"
     },
     {
       "path": "publications/journal_articles-16-overall-workflow-deep-learning/index.html",
       "bytes": 66027,
-      "sha256": "e168070c408e79baf2551a788c4991b73ca8a195cf69547ba7955cf664c3d27b"
+      "sha256": "b47e5fe362bf92b0d27ace6e6edb0c5c732228529d0d29c2cd0bc4e818ec3987"
     },
     {
       "path": "publications/journal_articles-2-towards-a-non-invasive-mheal.rsc",
       "bytes": 27749,
-      "sha256": "0b6452d1faa5672c22afbb2d5018970122ba3136237fa435977cc4cb3038c202"
+      "sha256": "b18ece23edb49d06e1b24906d67ff5fc240b594ab4417f338ba4610632ea3ee6"
     },
     {
       "path": "publications/journal_articles-2-towards-a-non-invasive-mheal/index.html",
       "bytes": 57702,
-      "sha256": "21350d019d7d10edd2c2bb689b44682025d1884bfa0f638e1487f2a13f4aa70a"
+      "sha256": "e7103bc9b3801e67eac28976bee423056cc0347b6da418ffc2f4da55dcca72d8"
     },
     {
       "path": "publications/journal_articles-3-smartphone-based-non-invasiv.rsc",
       "bytes": 31193,
-      "sha256": "247480d11be2f7461abb4dbef6285320eaccfb6344e85527add2383a62fb84ba"
+      "sha256": "3b8ae18cbf2baa3370b6b5794daaa0d8134822a5d9505bc9224db0a29601ffc6"
     },
     {
       "path": "publications/journal_articles-3-smartphone-based-non-invasiv/index.html",
       "bytes": 64606,
-      "sha256": "44b636287b98ba958e0de8e1b6a5f413920d182336c3d84cd7ed7d26d46facd2"
+      "sha256": "367edc94126593eb0253613399912ce1bfd7e6e5aae7ea97908c305b1829bcba"
     },
     {
       "path": "publications/journal_articles-4-noninvasive-estimation-of-bl.rsc",
       "bytes": 34321,
-      "sha256": "e705db9812f4e5b722a5f500d9bd0abe5dd7f7146fef923e3ded2d7eb5805f05"
+      "sha256": "522ab5bfcbf2f7f34ab7af8f2e01fdd084dec9af5446fca25925213f687d8c61"
     },
     {
       "path": "publications/journal_articles-4-noninvasive-estimation-of-bl/index.html",
       "bytes": 72546,
-      "sha256": "7a882f4ff4db71f44b68ecb83893f3a93f6f40cb364c6edab3ce064a0d0a1abf"
+      "sha256": "a33c5018b127db7860121506f6fa9c2d6ca4d25bd23ddae58a662197ac2b67de"
     },
     {
       "path": "publications/journal_articles-5-pulsesight-a-novel-method-fo.rsc",
       "bytes": 34749,
-      "sha256": "adbc95cd40702b630c6ea48767fcb6ce4090b514dad01119784822358f62a6a2"
+      "sha256": "86edc1c745d1a2dc6997a7c8174fd0d51269362848b2055fc014d8123958546f"
     },
     {
       "path": "publications/journal_articles-5-pulsesight-a-novel-method-fo/index.html",
       "bytes": 73202,
-      "sha256": "4c0f5cc1880fe224fd00aab608e92745d9fa837767b6871fccfbf14c69cd63ce"
+      "sha256": "16cd51fe5907117b5aaf765b9ba8d22db5e137e5f2b7815bfed21ad474c28d2a"
     },
     {
       "path": "publications/journal_articles-6-a-systematic-review-on-eye-a.rsc",
       "bytes": 36266,
-      "sha256": "57f45629654c3a9e390f295b1e1b2186de5af9edde9cffaebf51852c997b04e2"
+      "sha256": "ba08504e4006b70307a8f52b86f86ef32638355233df79870bbac29460010852"
     },
     {
       "path": "publications/journal_articles-6-a-systematic-review-on-eye-a/index.html",
       "bytes": 78292,
-      "sha256": "07b2524755eb4b4ea7b2ee43f4fb8211fef05f2009e1755268ee8d696273c180"
+      "sha256": "4a4d39184476db013beeca9b1cf5a6a01b348b48f34a6ef1599aceb7407f282f"
     },
     {
       "path": "publications/journal_articles-7-camera-agnostic-oct-generati.rsc",
       "bytes": 34786,
-      "sha256": "9f363fc079b3f53425028a491ec80c036147993e5c23bab6c4b5765c2224774f"
+      "sha256": "c4a668c4153de315d10f86cd76c304032eb10cf055b4c2ca10b46291a1f5d530"
     },
     {
       "path": "publications/journal_articles-7-camera-agnostic-oct-generati/index.html",
       "bytes": 71981,
-      "sha256": "91417cbe32ddc1710acf7067ca6a1b54d47d5a916799f772c1a09870266f772e"
+      "sha256": "0baef21bb1ce2c4c9f890219aed1a731b3c17b56f87f17383edbc19541b2a348"
     },
     {
       "path": "publications/journal_articles-8-study-results-of-mcare-devel.rsc",
       "bytes": 39257,
-      "sha256": "b282557598f94ff2856b37c3bcd93b1236e19a34b2cf7256b979241ef74ca9b5"
+      "sha256": "300ffa297187710a31a49c2a8b9c45beea1d3d784bb9d188f8fcd6e3bc35b8f1"
     },
     {
       "path": "publications/journal_articles-8-study-results-of-mcare-devel/index.html",
       "bytes": 86086,
-      "sha256": "2eedf35468742f8bcd3ebf3ef3ef343975faea3d52e7347d6f296dea97318e9f"
+      "sha256": "731a45c59d978e3c0bd4d6ecc1bbed9980fc902b34ba0ea44a1085a3beda306b"
     },
     {
       "path": "publications/journal_articles-9-ubiheart-a-novel-approach-fo.rsc",
       "bytes": 32086,
-      "sha256": "8b7e4dc1626b1b91713fb5964d6b8c05feab2ae79a0a8724c22084e9f8a949f9"
+      "sha256": "f5c07cb25a9add1e488226c214a2525ae30644bc65e878b628ff0da605e1c169"
     },
     {
       "path": "publications/journal_articles-9-ubiheart-a-novel-approach-fo/index.html",
       "bytes": 66724,
-      "sha256": "14b2a5b1d5722abec11e1d467710d18d12b97de2681d8fb625f4780d723e1cd4"
+      "sha256": "ada1ab84d8139272004106e83cd3d356de41dc094841637009ad37d9335ef97f"
     },
     {
       "path": "publications/manuscripts-1-mvor-a-digital-health-soluti.rsc",
       "bytes": 18652,
-      "sha256": "b7529e05415f8056157a0eea90186231fe157e99e885577e01be370e425102d7"
+      "sha256": "ede49880f613b2cfc4be762bdfc367d89404f15387a7da02a94d862c9e46b0e5"
     },
     {
       "path": "publications/manuscripts-1-mvor-a-digital-health-soluti/index.html",
       "bytes": 37132,
-      "sha256": "ab026948a0bed15b243a8b496d39598ef953da874ddb2410444e9445af4097dc"
+      "sha256": "546c52af42f1b1baf08511649dfdc77911ccfbc358e749471b6cb1f883dd80fa"
     },
     {
       "path": "publications/manuscripts-10-non-invasive-white-blood-cel.rsc",
       "bytes": 30724,
-      "sha256": "5f9b01809e4bdd558eef1d7ed447c128e8e84ef370544163988dc0182d74c89f"
+      "sha256": "70bad502ab664f91b7627faeab0b84baba9afccd1dde91d47b3d298c0ee5f732"
     },
     {
       "path": "publications/manuscripts-10-non-invasive-white-blood-cel/index.html",
       "bytes": 63815,
-      "sha256": "735216af66b67f103e2d918ffb8e0cd84528314df1d98360f56209bbf2b925bd"
+      "sha256": "e83263092811b7d98d7cb23a4f50d3916b55c02200489278457215202d4bb62c"
     },
     {
       "path": "publications/manuscripts-2-towards-developing-an-mhealt.rsc",
       "bytes": 32668,
-      "sha256": "f4cfad786d64cdaa36b398655f0d353868e0274923d6371587a24dcd68678d30"
+      "sha256": "fd1f6570f262c75d62a33a23a8ec267720f02a78265e43da49435b52311c3bb9"
     },
     {
       "path": "publications/manuscripts-2-towards-developing-an-mhealt/index.html",
       "bytes": 69010,
-      "sha256": "5a049d09f49aa71122544cfe4a4f93b1a38f9e4265dcb931623b5d2e1e1abf21"
+      "sha256": "173d235a949d3a8a9e8eb1733244f4fb88d3242e395fa58817bc8cff9bb47b93"
     },
     {
       "path": "publications/manuscripts-3-a-scoping-review-of-stress-i.rsc",
       "bytes": 19072,
-      "sha256": "e1410447df12c69b7f4ed7066b378727d85fbfe309e85d5205ef3a0f59f23c6c"
+      "sha256": "d8068a4158852e27d28e7f1ccfb798364310c71e7aa51a06e0ded9eff6279c2c"
     },
     {
       "path": "publications/manuscripts-3-a-scoping-review-of-stress-i/index.html",
       "bytes": 38220,
-      "sha256": "3594a625f48629c228767fd9a1c6ae4fb62df35a51ba73aaa2f6b411eb2b71fe"
+      "sha256": "a8bc71b51a9af8ca1c926108379ff1e6e23f93867fa3539c03510901467881ee"
     },
     {
       "path": "publications/manuscripts-4-data-efficient-retinal-diagn.rsc",
       "bytes": 18319,
-      "sha256": "d104f1137bd79437a420864c98061bdec5ffd975abd767876417c26dd18a46c5"
+      "sha256": "91f5073c1b1ef5315a36146499280bf0a42abae96fa435e8956c72e9105b9b21"
     },
     {
       "path": "publications/manuscripts-4-data-efficient-retinal-diagn/index.html",
       "bytes": 36619,
-      "sha256": "1281e232c2962b621b3124fa8615f83d991269da28a6c3fa2232f865dac17d34"
+      "sha256": "f9b7ac4b26c65c7f57065f3188768529c05432b5ccc5eb883ff38360507b2d6d"
     },
     {
       "path": "publications/manuscripts-5-causality-driven-analysis-of.rsc",
       "bytes": 18055,
-      "sha256": "bccea968e05fb223adee12a7082bd4ee613101e181210eff2858ac3e00e563a6"
+      "sha256": "fdf0a215de0ec4d184ab9cc53aab32820dcd975a40d2a91a1fc04720a694e159"
     },
     {
       "path": "publications/manuscripts-5-causality-driven-analysis-of/index.html",
       "bytes": 36167,
-      "sha256": "e4360c0a1b34a0b9b28813deb1f8eabd835ce7e2426a8975810f10658bd7e6df"
+      "sha256": "e7b7458338171f5b3a35462e76f02a2961ae92176779bb80957b2dba5fd1a141"
     },
     {
       "path": "publications/manuscripts-6-ubifacetemp-towards-a-smartp.rsc",
       "bytes": 18433,
-      "sha256": "af55b40c4532b21354fb50f123f56a8546dbbe3e9416df2fe269ab8e79053fd0"
+      "sha256": "900e259cc0932e6c44157d01e8d609fefcc1327707e2f2790551fa84fc93cf5d"
     },
     {
       "path": "publications/manuscripts-6-ubifacetemp-towards-a-smartp/index.html",
       "bytes": 37067,
-      "sha256": "b36d2f219483c07e31e5e087b426934d6bd3c0a1428ba6ee8abbc017af1901d7"
+      "sha256": "082b27751502a9a476d8845412d629128a3336015b141112080b78028607e72c"
     },
     {
       "path": "publications/manuscripts-7-deep-denoising-of-transcutan.rsc",
       "bytes": 18354,
-      "sha256": "e265e8fda78f5473e7bdb48991b9b5141d93086a67f4cbe683d717755df4ddbb"
+      "sha256": "6128a92ee56f23026fe0eeab106cc1647205f3b2e030f4e2d512517ff88f1f07"
     },
     {
       "path": "publications/manuscripts-7-deep-denoising-of-transcutan/index.html",
       "bytes": 36909,
-      "sha256": "8983660fa3535c94742db60269848dd6b7299707a8a5c52ade18754573cd3def"
+      "sha256": "bb145ddfdbefaaa7f830a06c19bc274beb00bbc84a06ab373f508fb94c8ea062"
     },
     {
       "path": "publications/manuscripts-8-a-multi-model-analysis-of-no.rsc",
       "bytes": 33454,
-      "sha256": "ebc9066e5091e0416248ea03e98c9a9333de262399a8e02e7d04a1e2b1f2c7eb"
+      "sha256": "9f7988c0c174408a2c88c7660d8b914120c4ab955a6601d743203a3b547e724f"
     },
     {
       "path": "publications/manuscripts-8-a-multi-model-analysis-of-no/index.html",
       "bytes": 69509,
-      "sha256": "8e954b12d4a31a2afbee1da099b9f58df8fc3a0f741c8ce8651c8fb3db1410b5"
+      "sha256": "bf5627570f9176fd32505adfca0efe904543f5f6d98fff56f7ed68574faac201"
     },
     {
       "path": "publications/manuscripts-9-a-hipaa-compliant-digital-sy.rsc",
       "bytes": 18289,
-      "sha256": "59580a915b4ce04e9b88261c0468f774da568a40c62737dcc6b2d680bdee51d5"
+      "sha256": "7ed9daf88c1c6dab491fa4de69b84363e133012ba7c6523cabfac8f570ce6b94"
     },
     {
       "path": "publications/manuscripts-9-a-hipaa-compliant-digital-sy/index.html",
       "bytes": 36651,
-      "sha256": "42e3795a16cb9e4b0ef4b8d4f01585ef7fb4a5227443987c61e89f08d2dffe73"
+      "sha256": "b707d7b789cc207a71c5e47f8e6d310b72703c8696789ead0017caea0ca49014"
     },
     {
       "path": "publications/patents-1-gaze-stability-test-systems-.rsc",
       "bytes": 23818,
-      "sha256": "2b6c68594205da6d22d0de5fc6a2a710e3713000177ae80ef7da19e46013f151"
+      "sha256": "34e13ce51d472596db944cdf176906483212b3f008edd68d85a6d9792af5dde6"
     },
     {
       "path": "publications/patents-1-gaze-stability-test-systems-/index.html",
       "bytes": 47464,
-      "sha256": "fca7ab854601ab8675af52fe6d9ec7b8785e6543dfb27ee7bf1cf999f1985aba"
+      "sha256": "52480f43212ecde25bb0fa25e1364bfd72675807638fdd47d486137839fe6653"
     },
     {
       "path": "publications/patents-2-stroke-screening-systems-and.rsc",
       "bytes": 17219,
-      "sha256": "56820cde9cfe0a00da8a094bfc7510ccf291893afd5cdc5be831d499a2822226"
+      "sha256": "e2bf2964dc6c7b9d586c61df91cd76b875fa71365cccb9c5e2718ed649375b49"
     },
     {
       "path": "publications/patents-2-stroke-screening-systems-and/index.html",
       "bytes": 33967,
-      "sha256": "9de52a0b802416af6eb3012d9f7b133840f380835ad8d876b1668698accb0075"
+      "sha256": "2383378da60ae55389b99dc83c564a354bef842a578d5fa275085d82b2781e47"
     },
     {
       "path": "publications/posters-1-construct-validity-of-a-smar.rsc",
       "bytes": 18128,
-      "sha256": "e8de332d483821dbdaa7b67aaf70b6ff72474c75f4d4f1c3c1e4b4574363f5c3"
+      "sha256": "219c55eb39fa037df0f5fd543c853e9a375b076028d28d17d6803969d95e03f2"
     },
     {
       "path": "publications/posters-1-construct-validity-of-a-smar/index.html",
       "bytes": 36201,
-      "sha256": "eae285ff325eb07f03d9ad8cf3aff0eda5d750df132e2bf3cb482f781c020828"
+      "sha256": "45404edeef448963686e631b994f3c384c9fbef9351a182d6faff4463b586146"
     },
     {
       "path": "publications/posters-10-rotier-j-zeeman-j-oh-h-masud.rsc",
       "bytes": 18586,
-      "sha256": "684e94149111b42833a4a366d15babfc3bbf50603ab5cc96db7c4805a8ccb40f"
+      "sha256": "e73d0068a02528710712361db1cec9003227a81d85f4f88826333f5d838b2503"
     },
     {
       "path": "publications/posters-10-rotier-j-zeeman-j-oh-h-masud/index.html",
       "bytes": 37849,
-      "sha256": "ccac0de6d14db617af9902eb266582aaef4c78946dce7ef2f8842f1c1b390df8"
+      "sha256": "4eed3250dafc204e653898e4ee57cdfbb9a80cf2ad2e2d5d65db2c3473031f33"
     },
     {
       "path": "publications/posters-11-a-digital-platform-towards-v.rsc",
       "bytes": 18518,
-      "sha256": "2c537fe4092528f955765594b6259e12892d8b33a508d88038e224e29fc75a92"
+      "sha256": "38ca8ccafdf8f8bd547299f631d490518b7a183048b1c89c153c9b4896a596be"
     },
     {
       "path": "publications/posters-11-a-digital-platform-towards-v/index.html",
       "bytes": 36777,
-      "sha256": "f2d7645bd380a0ef2c75b52030d3a003c2887a57d41f007de42756a831748758"
+      "sha256": "5dfe9938e4a2ea1365146a65ddcf293a587e0ce60e9c1ee0e87005809200dc97"
     },
     {
       "path": "publications/posters-12-braid-hlm-a-machine-learning.rsc",
       "bytes": 18681,
-      "sha256": "6d64ab6b50b651c8973a35b1d5aa2a981b38e483d0ef9a11d257843b89586c17"
+      "sha256": "8c461e6158593c2bdfffa9d8339cab19bade6326e92227a1aa7c41a5ac288d5b"
     },
     {
       "path": "publications/posters-12-braid-hlm-a-machine-learning/index.html",
       "bytes": 37264,
-      "sha256": "47f2b73c37b3f4d5b9c49ed0727b25950e2a340914f7cc43d3df3463439991b0"
+      "sha256": "d9d4dec62653ebfbfba82cec571fdb981838efb46ad8c8112bf450417a6075f8"
     },
     {
       "path": "publications/posters-13-a-novel-approach-for-underst.rsc",
       "bytes": 18852,
-      "sha256": "12021780e93ec89071cadb534322dc4e5e722c3e6e9e990f1c22929215b3c8d2"
+      "sha256": "17ef9f5df64f673349da39717103a625f361fda11b27325d4e8e6af152575e67"
     },
     {
       "path": "publications/posters-13-a-novel-approach-for-underst/index.html",
       "bytes": 37636,
-      "sha256": "a6472d8b0df0a2d8d0f1b7a8cda41c656c4de8a70938ae40c2487f0247e0883a"
+      "sha256": "f81d5cf7ba18efb99745b9acd9f688f1b06cde74f929e7b616566937ce17bdd8"
     },
     {
       "path": "publications/posters-14-maid-a-mobile-based-tools-fo.rsc",
       "bytes": 18995,
-      "sha256": "eea8c41efe22cabf72699a742be580cf74d7aea99874d8f4c8553474e6690be1"
+      "sha256": "a1b6eb4c8e14b6dd6d8d5934546450e7372b44c19d1fae2ed6da010d7123008a"
     },
     {
       "path": "publications/posters-14-maid-a-mobile-based-tools-fo/index.html",
       "bytes": 37875,
-      "sha256": "dc539661e0b483c5d181961203bd94354afc6afd405502d22a9da01cb4218e7d"
+      "sha256": "fe712ec6db43ad7abbcbd33114c9a6043b07c225a68f6787086a9e8bf58feedc"
     },
     {
       "path": "publications/posters-15-mcare-a-mobile-based-care-fo.rsc",
       "bytes": 18244,
-      "sha256": "6ad350efc4d24038fd6329178ff7b8d6deaaa5355aad24dbbf3c9d086b4250cd"
+      "sha256": "05266376def67209137e284503a8ea67e6ab2e79f79c2cabc9c564f5b9d9216a"
     },
     {
       "path": "publications/posters-15-mcare-a-mobile-based-care-fo/index.html",
       "bytes": 36589,
-      "sha256": "79e718aeddaf5a04c2940d903cf0a5fc5614a34d267bbc8e8f4274f1aada5bef"
+      "sha256": "fb8700d1d6dbf1cdfff62c23bc1f8f216062f03a6b84f6022a580a15294feecb"
     },
     {
       "path": "publications/posters-2-importance-of-system-xc-medi.rsc",
       "bytes": 19274,
-      "sha256": "eff8d260f117cc81921ddc54d4eba98dc87fe667841307015325c125e51aa598"
+      "sha256": "130f832927bea151aee525f007dcf3815daf00cbd9e5708b4af5bfd64dadba9d"
     },
     {
       "path": "publications/posters-2-importance-of-system-xc-medi/index.html",
       "bytes": 39085,
-      "sha256": "6b94569d0f953eb8d6896b41af87ac40eb41deb00f1670f3e6d32d30fc29d25f"
+      "sha256": "def861d3162b66c17ea73c4676ecf3305436e8aa9e519bc8381e4185a2c2f8fd"
     },
     {
       "path": "publications/posters-3-ubiwhite-smartphone-based-no.rsc",
       "bytes": 18629,
-      "sha256": "03d9eb0025917a7f5da6086d3589be494f559a2c7837cf7f3fa03b9614e8cd9f"
+      "sha256": "e54f629b3cb400bd645ec6017413d3d4b915ce42ec3bc18db19845efb2d612d8"
     },
     {
       "path": "publications/posters-3-ubiwhite-smartphone-based-no/index.html",
       "bytes": 37274,
-      "sha256": "1cd3938526296dc64e9aea54e5e03b7f4b692bb0f6491362b81cbd4d8fd84662"
+      "sha256": "5c078967793425bbd3ef4a8c46b006295589c32bfc2e08ef027e0f4e4b31cecd"
     },
     {
       "path": "publications/posters-4-functionality-of-voice-activ.rsc",
       "bytes": 18366,
-      "sha256": "2039b8b21fa297dd08434d5f871d980534b7806650d4ae6871e2f68adf668a85"
+      "sha256": "1688da1e64cfdd671f3e17f8de6d4c869698729b2803fc11e43ac9eb99b64ad2"
     },
     {
       "path": "publications/posters-4-functionality-of-voice-activ/index.html",
       "bytes": 36370,
-      "sha256": "b1bec9c948b3aa74f0723401fcecc8f392b38b15b158c3efc88d7e0e24eb5e58"
+      "sha256": "23a4881474a5c4a5215b3df32f857684ad9ea2d8f0232265ac16f3e29e336f79"
     },
     {
       "path": "publications/posters-5-generative-ai-based-multi-mo.rsc",
       "bytes": 18832,
-      "sha256": "71b817cb571b8cb0d82de906846441fc5b5f12571d6030f52f2d0260fd284d2a"
+      "sha256": "99fde1df681b34674892e175e21ee0a93748a588fc594347c9fed07ad82d1616"
     },
     {
       "path": "publications/posters-5-generative-ai-based-multi-mo/index.html",
       "bytes": 37441,
-      "sha256": "d0fc32e8368bd0c9463899f0e2fe89c20729c205110600d368f049b5ce44603d"
+      "sha256": "d962a5341b65ca0961e42fc5e91c4a6ea837710ce558de14bb479dd062728e7b"
     },
     {
       "path": "publications/posters-6-sakifa-aktar-masud-rabbani-m.rsc",
       "bytes": 19270,
-      "sha256": "4f8d8fbad6effd1503603c736eae5761f370ac5461e9c3b262e0ca5fbd2a5cce"
+      "sha256": "75e2f1e89ee1255aba0a8d3e6c08f676321a3f0d7d2de3ecee20e56e7ef96bfe"
     },
     {
       "path": "publications/posters-6-sakifa-aktar-masud-rabbani-m/index.html",
       "bytes": 38865,
-      "sha256": "abe901b636f0359b653fc6885e279c1730f5a7635eadd91771f47d45febe06a1"
+      "sha256": "cb0b08c44a6a36fa45c3049af3ab2438490e38f8c094ecd6e8a7fdaab8cbc43b"
     },
     {
       "path": "publications/posters-7-qretina-a-quantum-computing-.rsc",
       "bytes": 18727,
-      "sha256": "f774370343d617a055639e42f93433d427b83cf237e43dcf126c61d087533928"
+      "sha256": "13dd183d877f719baa3ad50685e26d10bf3d0b8c3344ce85197ac458ca23f520"
     },
     {
       "path": "publications/posters-7-qretina-a-quantum-computing-/index.html",
       "bytes": 37375,
-      "sha256": "5ee97bcd4e08a578bbe630012eb13ebc26879c2f6eb1c68d42dde2457fc2e51c"
+      "sha256": "53aa4ff69acc6c3959997529407230d06137d84455fe3902935dfd1d74b3385e"
     },
     {
       "path": "publications/posters-8-quantum-machine-learning-in-.rsc",
       "bytes": 19069,
-      "sha256": "28c83e990ca141b95254a2f194a59d29bc7b6699b42cc3851560209f96631cc1"
+      "sha256": "aaa561fd93b3742f928034add4812f7073273c72dfc176fc09e21b35495accbb"
     },
     {
       "path": "publications/posters-8-quantum-machine-learning-in-/index.html",
       "bytes": 38175,
-      "sha256": "45254c3c8f6696980e56152e48382e441eed24e92666b1946099de0e53ee2f4e"
+      "sha256": "c9eed27188f811fff5f7bbaa63745697b37a409f086578651d9e64feda31a693"
     },
     {
       "path": "publications/posters-9-smartad-association-of-retin.rsc",
       "bytes": 19166,
-      "sha256": "a0e716cfe9e03b09b08f37160933127824b21b4f3dea614148687f0cbd2ad62c"
+      "sha256": "2f1d135f155f2c7f19403082763a57435cd97ff8bfed6fbd666951679b74f683"
     },
     {
       "path": "publications/posters-9-smartad-association-of-retin/index.html",
       "bytes": 38385,
-      "sha256": "f584f98aded01de14d80e6e2bb6adfc22602d810e758ab3d2d8a29db6dc7d88f"
+      "sha256": "eca37139fd1f9260f89353ff138d8d4ebb8b4c3c3a905f5f154f30d1436f8987"
     },
     {
       "path": "research.rsc",
       "bytes": 26109,
-      "sha256": "f16112405bbefc9449ed31fd10d6a77ca7ed5b244e07644aca621dfa83ac1e38"
+      "sha256": "5f100c9dfc917892cc5196d20ea00f8ad771df4e12923cf5af72d0b2fdf1b03f"
     },
     {
       "path": "research/bangla-nlp-language-technologies.rsc",
       "bytes": 40788,
-      "sha256": "271e5ff50cac91988e836874edbdf5d9f3d971dc1f66651635a906651aec8128"
+      "sha256": "cd6929c057f13c9735a29863bdb3f73f89f63bae216d98188240a3d9dc4ca609"
     },
     {
       "path": "research/bangla-nlp-language-technologies/index.html",
       "bytes": 77730,
-      "sha256": "b736f4ef863ad002e35c47af8a9f0a4be22b8c8850e86c725fb49df0ded4a373"
+      "sha256": "c581c0517543c05d553ecc0746c483b4a6171562da40baca296d63aeeb161ea0"
     },
     {
       "path": "research/conversational-ai-chronic-care.rsc",
       "bytes": 40461,
-      "sha256": "a98f587e473e866ade6392e04a64e49aa41518181bd2bd437e042f23f6371475"
+      "sha256": "afb92fbc0da95d6fcdff58bb9c5d3b9a4af5b79425b23614b72f708fbcc99992"
     },
     {
       "path": "research/conversational-ai-chronic-care/index.html",
       "bytes": 77018,
-      "sha256": "e36de3d6cf71de703eeb91b4c9967446907096e86e888318093954abc7f61e99"
+      "sha256": "329c26d378fef8c86befbe8b256d7e90f2028ee27fd14ec85ccf6588eee21d5d"
     },
     {
       "path": "research/eeg-brain-computer-interfaces.rsc",
       "bytes": 38980,
-      "sha256": "592c56c977741b54e2379f958b937fe35b597f23266f9cc05f37e28fc07318c2"
+      "sha256": "91201d3e14a0687db6220cf8eca213c3e9c5d349a091836526c1e56fab4bc6e5"
     },
     {
       "path": "research/eeg-brain-computer-interfaces/index.html",
       "bytes": 74848,
-      "sha256": "d27003555988c862a47d7d81e1a352622af8eba0b589e0542f846807c989c2d1"
+      "sha256": "20f4ee738c98ecf08752c7dea4c8e2b8a045098f49300577b1d453558ece2668"
     },
     {
       "path": "research/index.html",
       "bytes": 52423,
-      "sha256": "6cf0c7ee479f35557fb54825d6dab8f93f99e371948aa19a93421e71f20bd222"
+      "sha256": "88bf3795047bc89514b79f3f50887f4d27655a88d7ba3a48d5ad31e93d117a77"
     },
     {
       "path": "research/mobile-health-ai.rsc",
       "bytes": 53934,
-      "sha256": "9ad7f926270be0c431f7c3c3b45aefa5e59b0090a044f1dc0978402803952df8"
+      "sha256": "973ed4580119cee62645ed03a92d3c356db68b5a4e709f9f279ca0f18c9e9a13"
     },
     {
       "path": "research/mobile-health-ai/index.html",
       "bytes": 103806,
-      "sha256": "8f0c0432807879b3febfc3e06c7f4f976730b1ff7fb027347ac6cbeb229daca7"
+      "sha256": "c5074fc4918e53598deefb70a771d265b7bae901ce2e518386c2fd2f0ccedb22"
     },
     {
       "path": "research/mobile-health-autism-care.rsc",
       "bytes": 47233,
-      "sha256": "e7705b74cfac42cfb6af8c666cf48fc45d959f5dde1e9c62ef5ed0b4f42bf8ea"
+      "sha256": "fe64a2a832043a925aeea285cb519e4c9296b6af560bc6012ba87177d759ce3c"
     },
     {
       "path": "research/mobile-health-autism-care/index.html",
       "bytes": 90375,
-      "sha256": "5d893e6579857e549b5de45a6e705cd9e8a0a6f99803acb5305b0748e8b8fecb"
+      "sha256": "ba3f2368e34a86cc20f334414a11dd41b84c87557a50c803eb6adf4fce19f79c"
     },
     {
       "path": "research/non-invasive-health-sensing.rsc",
       "bytes": 51225,
-      "sha256": "ef08f990070d43c6fc3c1ea8c633e5decb848d9d9061d9e0853b43aebe74af39"
+      "sha256": "bf168fe3e3a9a30d5eaa540f22d37fc4b53cfc3adb926fe1cb77d694d211d004"
     },
     {
       "path": "research/non-invasive-health-sensing/index.html",
       "bytes": 98417,
-      "sha256": "f2947c1e3a6c2965bdc81aa6904adef2a8ddc3af77adceb4a51f652d5abddbc9"
+      "sha256": "9d553d2602851fcf73f28391c9b20069e4b8e4881d2d7ff46b49d5f2ad8d86a8"
     },
     {
       "path": "research/quantum-machine-learning-healthcare.rsc",
       "bytes": 39871,
-      "sha256": "19cd9e81f2977c4b945a12bf90ca27daf04db946d532bddff5ba9ddd1bfc5f63"
+      "sha256": "68fca1b56445ab90ff406cc7977dc55c33dae8a5c09485f5659c7bf06f0f4918"
     },
     {
       "path": "research/quantum-machine-learning-healthcare/index.html",
       "bytes": 75853,
-      "sha256": "b8035d576416a399813802462375bac3b7ab2612d4486096dceb135fd2b5f8f6"
+      "sha256": "b774edc937ed381f7c3c1dafd10740780b12b880793caa6434a516f079d4bc49"
     },
     {
       "path": "robots.txt",
@@ -2526,13 +2526,13 @@
     },
     {
       "path": "service.rsc",
-      "bytes": 44169,
-      "sha256": "9f4f0123f84d2b5c9ad4a048f66d0c493e3cd3fe0c8d4c5852fcbe813336c556"
+      "bytes": 45361,
+      "sha256": "f5e9cb2f094a7a937f1408b05cd1c5ad20abbaa18c1e39194a7235f877a1e6b3"
     },
     {
       "path": "service/index.html",
-      "bytes": 88743,
-      "sha256": "1e2f15d8f84712ff8e8e79381c788e94f078702d20a1fec18bc7358752e786cc"
+      "bytes": 90883,
+      "sha256": "9275d0b1999e29cb68a25a132726c8dc9e7c8ada4d58d08cfbf3d6197cf6ea55"
     },
     {
       "path": "sitemap.xml",
@@ -2547,17 +2547,17 @@
     {
       "path": "vcard.rsc",
       "bytes": 8875,
-      "sha256": "df7a37119fb13e93fe20a0d3609a33870109933d84711f0cf57ec7a1788ebf2a"
+      "sha256": "34c9f90ed60bb515c92f94bf4f14226b3f0a28037454867675b66b7786f70f8f"
     },
     {
       "path": "vcard/index.html",
       "bytes": 30514,
-      "sha256": "3f56015c247f518d4cd3cb0e9519557b68aad474caea7b85509920c66c10b3e1"
+      "sha256": "f06471766c6d7e3ba0aff93f4dd3aee31cd6d5de7d662c693fc23454f7dbbf07"
     },
     {
       "path": "vinext-client-entry-manifest.json",
       "bytes": 79,
-      "sha256": "d991687a100b1ef277c4802a3e4d65cd87ce66083b9f230ae269d9dbb44fc59b"
+      "sha256": "e6fcc38a720c9f57d134a73937a08825faa43b0a4f9c4570eba3f6583670f3a2"
     }
   ]
 }
